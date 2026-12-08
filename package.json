@@ -17,6 +17,11 @@
         "prettier": "3.9.9",
         "sass": "^1.105.1"
     },
+    "overrides": {
+        "cypress-axe": {
+            "cypress": "$cypress"
+        }
+    },
     "scripts": {
         "build": "npm run build:js && npm run build:css && npm run build:images",
         "build:js": "esbuild --bundle web/assets/main.js --minify --outfile=web/static/javascript/all.js --sourcemap --resolve-extensions=.mjs,.js",
