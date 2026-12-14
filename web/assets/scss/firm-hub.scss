@@ -16,6 +16,10 @@ $moj-assets-path: "/supervision/deputies/firm/static/assets/";
   background: govuk-functional-colour("body-background");
 }
 
+.govuk-footer__crown {
+  margin-bottom: 5px;
+}
+
 .sirius-firmhub {
   .govuk-width-container,
   .moj-header__container,
